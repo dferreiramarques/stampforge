@@ -205,6 +205,10 @@ earcut 2.2.4 and Bezier fitting are inlined — zero network requests at runtime
 
 ---
 
+## Privacy
+
+Nothing you create is sent to a server: your data stays in your browser. Privacy policy: <https://stampforge.monco.io/privacy.html>
+
 ## License
 
 MIT — David Marques · 2026
